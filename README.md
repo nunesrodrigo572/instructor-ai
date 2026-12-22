@@ -62,3 +62,4 @@ Turn on the Coverage Check warning from day one, in Preferences. It is off by de
 Instructor AI is a product name used here for identification. Course structures and export formats may differ between releases. Check the vendor documentation for the version installed on your machine.
 
 <!-- m:6ef7ee09e4 -->
+
